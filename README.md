@@ -58,11 +58,11 @@ Sou estudante de **Engenharia de Computação** na **UNIC – Universidade de Cu
 
 ### 🚀 Projetos
 
-- 🌦️ **Estação Meteorológica em Escala Reduzida** — estação meteorológica em miniatura para coletar dados do clima *(iniciação científica)*.<br />
-  ![Arduino](https://img.shields.io/badge/Arduino-0e1a2b?style=flat-square&logo=arduino&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-0e1a2b?style=flat-square&logo=cplusplus&logoColor=white)
+- 🌦️ [**ClimaLab — estação meteorológica com monitoramento em tempo real**](https://github.com/Calxito/ClimaLab) — Arduino Uno com 3 sensores DHT22 (base, meio e topo), backup em microSD e envio por Wi-Fi para um servidor Node.js em Docker. O app web mostra os valores ao vivo, gráficos, histórico e alertas no celular *(iniciação científica)*.<br />
+  ![Arduino](https://img.shields.io/badge/Arduino-0e1a2b?style=flat-square&logo=arduino&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-0e1a2b?style=flat-square&logo=cplusplus&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-0e1a2b?style=flat-square&logo=espressif&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-0e1a2b?style=flat-square&logo=nodedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0e1a2b?style=flat-square&logo=docker&logoColor=white)
 - 💧 **Evaporímetro Automatizado** — instrumento que mede a evaporação da água de forma automática; trabalho na construção e na calibração *(iniciação científica)*.<br />
   ![Arduino](https://img.shields.io/badge/Arduino-0e1a2b?style=flat-square&logo=arduino&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-0e1a2b?style=flat-square&logo=cplusplus&logoColor=white)
-- 🌐 [**Projeto de extensão — site acadêmico**](https://github.com/Calxito/projeto-site) — em equipe, organizamos e remodelamos o site de apresentação de um professor da UTFPR, a pedido de um dos nossos professores, que fez pós-doutorado com ele.<br />
+- 🌐 [**Projeto de extensão — site acadêmico**](https://github.com/Calxito/Projeto-de-Extensao) — em equipe, organizamos e remodelamos o site de apresentação de um professor da UTFPR, a pedido de um dos nossos professores, que fez pós-doutorado com ele.<br />
   ![HTML](https://img.shields.io/badge/HTML-0e1a2b?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-0e1a2b?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-0e1a2b?style=flat-square&logo=javascript&logoColor=white)
 
 ---
@@ -70,7 +70,8 @@ Sou estudante de **Engenharia de Computação** na **UNIC – Universidade de Cu
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Calxito&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0e1a2b&title_color=FACC15&icon_color=FACC15&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Calxito&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0e1a2b&title_color=FACC15&icon_color=FACC15&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Calxito&locale=pt_BR&hide_border=true&background=0e1a2b&ring=FACC15&fire=FACC15&currStreakNum=FACC15&sideNums=FFFFFF&currStreakLabel=FACC15&sideLabels=C9D1D9&dates=8B949E&stroke=1f2a3d" alt="Total de contribuições e sequência de dias" />
 </p>
 
 ---
