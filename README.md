@@ -1,6 +1,15 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1a2b,100:2563eb&height=190&section=header&text=Gabriel%20Calixto%20Gonzaga&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Engenharia%20de%20Computa%C3%A7%C3%A3o%20%E2%80%A2%20UNIC&descAlignY=60&animation=fadeIn" alt="Gabriel Calixto Gonzaga · Engenharia de Computação · UNIC" />
 
 <p align="center">
+  <a href="https://github.com/Calxito">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&duration=3200&pause=900&color=FACC15&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Gabriel+%F0%9F%91%8B;Estudante+de+Engenharia+de+Computa%C3%A7%C3%A3o;C%2B%2B+%E2%80%A2+C+%E2%80%A2+Python+%E2%80%A2+Arduino+%E2%80%A2+Godot;Do+hardware+ao+c%C3%B3digo;Buscando+meu+primeiro+est%C3%A1gio+%F0%9F%9A%80" />
+      <img src="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Gabriel+%F0%9F%91%8B;Estudante+de+Engenharia+de+Computa%C3%A7%C3%A3o;C%2B%2B+%E2%80%A2+C+%E2%80%A2+Python+%E2%80%A2+Arduino+%E2%80%A2+Godot;Do+hardware+ao+c%C3%B3digo;Buscando+meu+primeiro+est%C3%A1gio+%F0%9F%9A%80" alt="Olá! Eu sou o Gabriel, estudante de Engenharia de Computação buscando meu primeiro estágio" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Dispon%C3%ADvel_para-est%C3%A1gio-FACC15?style=for-the-badge&labelColor=0e1a2b" alt="Disponível para estágio" />
   <a href="https://calxito.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-acessar_site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0e1a2b" alt="Portfólio" /></a>
 </p>
