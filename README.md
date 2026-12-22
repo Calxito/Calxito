@@ -1,15 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1a2b,100:2563eb&height=190&section=header&text=Gabriel%20Calixto%20Gonzaga&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Engenharia%20de%20Computa%C3%A7%C3%A3o%20%E2%80%A2%20UNIC&descAlignY=60&animation=fadeIn" alt="Gabriel Calixto Gonzaga · Engenharia de Computação · UNIC" />
 
 <p align="center">
-  <a href="https://github.com/Calxito">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&duration=3200&pause=900&color=FACC15&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Gabriel+%F0%9F%91%8B;Estudante+de+Engenharia+de+Computa%C3%A7%C3%A3o;C%2B%2B+%E2%80%A2+C+%E2%80%A2+Python+%E2%80%A2+Arduino+%E2%80%A2+Godot;Do+hardware+ao+c%C3%B3digo;Buscando+meu+primeiro+est%C3%A1gio+%F0%9F%9A%80" />
-      <img src="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Gabriel+%F0%9F%91%8B;Estudante+de+Engenharia+de+Computa%C3%A7%C3%A3o;C%2B%2B+%E2%80%A2+C+%E2%80%A2+Python+%E2%80%A2+Arduino+%E2%80%A2+Godot;Do+hardware+ao+c%C3%B3digo;Buscando+meu+primeiro+est%C3%A1gio+%F0%9F%9A%80" alt="Olá! Eu sou o Gabriel, estudante de Engenharia de Computação buscando meu primeiro estágio" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Dispon%C3%ADvel_para-est%C3%A1gio-FACC15?style=for-the-badge&labelColor=0e1a2b" alt="Disponível para estágio" />
   <a href="https://calxito.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-acessar_site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0e1a2b" alt="Portfólio" /></a>
 </p>
@@ -71,7 +62,6 @@ Sou estudante de **Engenharia de Computação** na **UNIC – Universidade de Cu
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Calxito&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0e1a2b&title_color=FACC15&icon_color=FACC15&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Calxito&locale=pt_BR&hide_border=true&background=0e1a2b&ring=FACC15&fire=FACC15&currStreakNum=FACC15&sideNums=FFFFFF&currStreakLabel=FACC15&sideLabels=C9D1D9&dates=8B949E&stroke=1f2a3d" alt="Total de contribuições e sequência de dias" />
 </p>
 
 ---
