@@ -62,6 +62,7 @@ Sou estudante de **Engenharia de Computação** na **UNIC – Universidade de Cu
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Calxito&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0e1a2b&title_color=FACC15&icon_color=FACC15&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Calxito&locale=pt_BR&hide_border=true&background=0e1a2b&ring=FACC15&fire=FACC15&currStreakNum=FACC15&sideNums=FFFFFF&currStreakLabel=FACC15&sideLabels=C9D1D9&dates=8B949E&stroke=1f2a3d" alt="Total de contribuições e sequência de dias" />
 </p>
 
 ---
