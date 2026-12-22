@@ -1,0 +1,9 @@
+# não enviar para o GitHub
+.env
+.env.*
+.playwright-mcp/
+node_modules/
+*.iso
+*.exe
+Thumbs.db
+desktop.ini
