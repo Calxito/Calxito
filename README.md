@@ -83,7 +83,7 @@ Estou aberto a oportunidades de estágio. Fale comigo pelo e-mail **gabrielcalix
 <p align="center">
   <a href="https://calxito.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-calxito.github.io-FACC15?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0e1a2b" alt="Portfólio" /></a>
   <a href="mailto:gabrielcalixtogonzaga@gmail.com"><img src="https://img.shields.io/badge/E--mail-gabrielcalixtogonzaga%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0e1a2b" alt="E-mail" /></a>
-  <a href="https://github.com/Calxito"><img src="https://img.shields.io/badge/GitHub-Calxito-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=0e1a2b" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/gabriel-calixto-a63a782b6/"><img src="https://img.shields.io/badge/LinkedIn-Gabriel%20Calixto-2563EB?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjMiLz48cGF0aCBkPSJNOCAxMHY3TTggN3YuMDFNMTIgMTd2LTRhMiAyIDAgMCAxIDQgMHY0TTEyIDEwdjciLz48L3N2Zz4=&labelColor=0e1a2b" alt="LinkedIn" /></a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0e1a2b&height=110&section=footer" alt="" />
